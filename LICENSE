@@ -1,0 +1,84 @@
+THE PROMPT GUIDE: FINANCE — LICENSE & EDUCATIONAL DISCLAIMER
+=============================================================
+Vol. 02 · Superior Brass · The Prompt Guide Series
+
+IMPORTANT DISCLAIMER (NOT FINANCIAL, INVESTMENT, TAX, OR LEGAL ADVICE)
+----------------------------------------------------------------------
+This project is an educational reference, mathematical formula handbook, and
+prompt-engineering toolkit. Nothing in this repository, web application,
+interactive sandbox, or exported PDF constitutes personalized financial,
+investment, tax, accounting, or legal advice, nor a recommendation to buy,
+sell, or hold any security or pursue any financial strategy. Examples (including
+labeled US tax-account illustrations) are simplified for conceptual learning and
+may differ by jurisdiction and tax year. Always verify formulas independently
+and consult a qualified fiduciary financial advisor, CPA, or licensed attorney
+before making financial, business, or tax decisions.
+
+-------------------------------------------------------------------------------
+1. GUIDE CONTENT, EDITORIAL COMPILATION, PROMPTS & CHARTS — CC BY-NC-ND 4.0
+-------------------------------------------------------------------------------
+
+Copyright (c) 2026 Superior Brass — The Prompt Guide Series.
+
+The guide's original human editorial selection, structure, progression order,
+compilation, written explanations, prompt templates, diagnostic fixes,
+reference tables, and chart illustrations are licensed under the Creative
+Commons Attribution-NonCommercial-NoDerivatives 4.0 International License
+(CC BY-NC-ND 4.0).
+
+You are free to:
+  - Read & Use Personally: download, study, print, and use this guide freely
+    for personal learning and non-commercial reference.
+  - Share: copy and redistribute the unmodified guide in any medium or format
+    for non-commercial purposes.
+
+Under the following terms:
+  - Attribution: You must give appropriate credit to "Superior Brass — The
+    Prompt Guide: Finance" and provide a link to this license.
+  - NonCommercial: You may NOT sell, repackage, bundle into paid courses or
+    commercial products, or use the material for commercial purposes without
+    a separate commercial license from the creator.
+  - NoDerivatives: If you remix, transform, or rebrand the guide content, you
+    may not distribute the modified version.
+
+Commercial / Institutional Licensing:
+  Commercial rights (including print editions, paid bundles, classroom/team
+  licensing, and brand partnerships) are reserved by Superior Brass.
+
+Full legal text: https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode
+
+-------------------------------------------------------------------------------
+2. STATIC VIEWER SCRIPTS — MIT LICENSE
+-------------------------------------------------------------------------------
+
+Copyright (c) 2026 Superior Brass — The Prompt Guide Series
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of the generic static viewer & server scripts (app.js, sandbox.js,
+pdf-export.js, serve.ps1, verify-checksums.ps1) in this software (the
+"Software"), to deal in the Software without restriction, including without
+limitation the rights to use, copy, modify, merge, publish, distribute,
+sublicense, and/or sell copies of the Software, and to permit persons to whom
+the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software. (Note: Guide content files
+data-acts123.js, data-acts45.js, and charts.js remain governed by Section 1
+above — CC BY-NC-ND 4.0.)
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+-------------------------------------------------------------------------------
+3. BUNDLED LOCAL FONTS (fonts/) — SIL OPEN FONT LICENSE 1.1
+-------------------------------------------------------------------------------
+
+The self-hosted font files bundled under fonts/ (Inter, Newsreader, and
+JetBrains Mono) are distributed under the SIL Open Font License, Version 1.1
+(https://openfontlicense.org), which permits free offline redistribution and
+modification alongside this project.

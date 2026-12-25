@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="referrer" content="no-referrer" />
+  <meta name="description" content="76 personal finance, credit cards, car &amp; home mortgages, student loans, taxes, investing, trading, options warnings, crypto basics, 401(k)/Roth IRA, business, and valuation prompts synced across 5 tools. 100% offline. Educational reference only — not financial advice." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="The Prompt Guide: Finance — 5-Tool Personal, Business &amp; Quant Reference" />
+  <meta property="og:description" content="Vol. 02 of The Prompt Guide Series: 76 illustrated finance concepts ordered from beginner cash flow, credit cards &amp; taxes to mortgages, trading, crypto safety, valuation &amp; red flags—synced across 5 tools. 100% offline." />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'" />
+  <meta name="version" content="1.1" />
+  <meta name="last-checked" content="2026-12-24" />
+  <title>The Prompt Guide: Finance — Personal, Business &amp; Quant Reference (v1.1)</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23142b47'/%3E%3Cpath d='M14 46 L26 34 L36 39 L50 19' fill='none' stroke='%23e4b259' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='50' cy='19' r='4' fill='%237cc2ff'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="reading-progress-track" aria-hidden="true"><div class="reading-progress-fill" id="reading-progress"></div></div>
+
+  <!-- =====================================================================
+       COVER SPREAD
+       ===================================================================== -->
+  <header class="cover-section" id="cover">
+    <div class="cover-inner">
+      <p class="cover-eyebrow">Vol. 02 &middot; Superior Brass &middot; The Prompt Guide Series &middot; v1.1 &middot; Last checked: Dec 24, 2026</p>
+      <h1 class="cover-title">The Prompt Guide: Finance</h1>
+
+      <div class="cover-hero-frame" id="cover-hero-frame">
+        <canvas id="cover-hero-canvas" data-chart-id="cover_wealth_frontier" width="1280" height="760" aria-label="Compounding wealth curve versus fee drag over 30 years ($5k start + $500/mo)"></canvas>
+      </div>
+
+      <div class="cover-plate-switcher" id="cover-plate-switcher" role="group" aria-label="Choose cover visualization">
+        <button type="button" class="cover-plate-btn active" data-cover-plate="cover_wealth_frontier">01 Wealth &amp; Fee Frontier</button>
+        <button type="button" class="cover-plate-btn" data-cover-plate="cover_efficient_frontier">02 Efficient Frontier</button>
+        <button type="button" class="cover-plate-btn" data-cover-plate="cover_fcf_waterfall">03 Cash Flow Bridge</button>
+        <button type="button" class="cover-plate-btn" data-cover-plate="cover_monte_carlo">04 Monte Carlo Cone</button>
+      </div>
+
+      <p class="cover-subtitle">76 personal finance, loans, taxes, investing, crypto, business &amp; valuation prompts across 5 tools.</p>
+      <p class="cover-tagline">
+        Ordered from day-one cash flow and debt payoff to financial statements, DCF modeling, and accounting red flags. Pick your tool and copy exact formulas, scripts, or structured AI prompts—100% offline so your numbers never leave your device.
+      </p>
+
+      <div class="cover-disclaimer" role="note">
+        <strong>Not Financial, Tax, or Legal Advice:</strong> Educational reference and mathematical modeling toolkit only. Verify all numbers independently and consult a qualified fiduciary advisor, CPA, or attorney before making decisions.
+      </div>
+
+      <div class="cover-actions">
+        <a href="#contents" class="btn btn-cover-primary">Open Contents</a>
+        <a href="#playbook" class="btn btn-cover-ghost">AI Workflow Playbook</a>
+        <a href="#diagnose" class="btn btn-cover-ghost">Diagnose My Numbers</a>
+        <a href="#sandbox" class="btn btn-cover-ghost">Financial Sandbox</a>
+        <button type="button" class="btn btn-cover-ghost" data-open-builder>Plan Builder</button>
+        <button type="button" class="btn btn-cover-ghost" data-print-pdf>Download PDF</button>
+      </div>
+
+      <div class="cover-stats">
+        <span><strong>5</strong> Progression Acts</span>
+        <span><strong>16</strong> Core Chapters</span>
+        <span><strong>76</strong> Illustrated Terms</span>
+        <span><strong>5 Tools</strong> · 100% Offline</span>
+        <span><strong>v1.1</strong> · Last checked: Dec 24, 2026</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="book-shell">
+    <!-- ===================================================================
+         TABLE OF CONTENTS & LEGAL / EDUCATIONAL SCOPE
+         =================================================================== -->
+    <section class="editorial-sheet" id="contents">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow">Contents &nbsp;/&nbsp; Beginner to Expert Roadmap</p>
+          <h2 class="section-title">How to Use This Reference</h2>
+        </div>
+        <span class="header-hint">Select any line to jump straight to its spread</span>
+      </div>
+
+      <div class="toc-columns">
+        <div>
+          <p class="toc-group-label">Progression Order — 5 Acts · 16 Chapters (76 Terms)</p>
+          <ul class="toc-list" id="toc-chapters"></ul>
+        </div>
+        <div>
+          <p class="toc-group-label">Interactive Labs &amp; Controlled Comparisons</p>
+          <ul class="toc-list" id="toc-comparisons"></ul>
+
+          <div class="formula-box">
+            <h3>The 5-Part Financial Prompt Formula</h3>
+            <p class="formula-lead">
+              When asking an AI assistant or building a spreadsheet model, supply your inputs in this exact order so answers stay grounded in math instead of vague generic tips:
+            </p>
+            <div class="formula-pills">
+              <span class="formula-pill">1. Goal &amp; Horizon</span>
+              <span class="formula-pill">2. Exact Baseline Numbers</span>
+              <span class="formula-pill">3. Constraints &amp; Tax/Fee Rules</span>
+              <span class="formula-pill">4. Output Format (Table / Formula)</span>
+              <span class="formula-pill">5. Sensitivity &amp; Downside Check</span>
+            </div>
+            <p class="formula-note">
+              Use <strong>+ Add to Plan Builder</strong> on any card below to combine concepts into a clean Markdown checklist, spreadsheet spec, or structured prompt across <strong>Plain English</strong>, <strong>Excel / Sheets</strong>, <strong>Python</strong>, <strong>SQL</strong>, and <strong>AI Stress-Test</strong>.
+            </p>
+          </div>
+
+          <div class="legal-notice-box" role="note">
+            <strong>Educational Reference Only — Not Financial, Tax, or Legal Advice</strong>
+            <p>
+              All formulas, charts, and example scenarios in this guide are simplified mathematical illustrations for learning and modeling. Tax accounts labeled <em>(US Example)</em> illustrate mechanics without hardcoding annual statutory dollar caps that change each tax year. Always double-check formulas against current official guidance and consult a licensed fiduciary advisor, CPA, or attorney for your specific situation.
+            </p>
+          </div>
+
+          <details class="formula-box" id="changelog" style="margin-top:16px;padding:14px 18px;">
+            <summary style="cursor:pointer;font-family:var(--font-serif);font-size:1.02rem;font-weight:700;color:var(--navy-deep);display:flex;justify-content:space-between;align-items:center;gap:8px;">
+              <span>Version &amp; Changelog (v1.1 &middot; Last checked: Dec 24, 2026)</span>
+              <span style="font-family:var(--font-mono);font-size:11px;font-weight:600;color:var(--ink-muted);">Toggle</span>
+            </summary>
+            <div style="margin-top:10px;display:flex;flex-direction:column;gap:8px;">
+              <p class="formula-note"><strong>v1.1 &mdash; Dec 24, 2026:</strong> Accuracy &amp; consistency sweep across all 76 terms, Rosetta Stone, Playbook, Diagnose, and Live Sandbox (aligned cover $5k start + $500/mo caption and exact sandbox default KPIs; added zero-rate guards to Sandbox Python/SQL; corrected Rosetta Max Drawdown, Compounding, and Enterprise Value formulas; unified Kelly, DCF, PEG, asset-allocation, AR aging, CFF, and cash-conversion thresholds; updated 2025&ndash;2026 US student loan, 1099-NEC/MISC, Form 1099-DA, and IRA/crypto wash-sale notes).</p>
+              <p class="formula-note"><strong>v1.0 &mdash; Dec 19, 2026:</strong> Initial offline release &mdash; 5 progression acts, 16 chapters, 76 illustrated terms, 5 synced tools, Live Financial Sandbox, Plan Builder, and zero-dependency offline PDF exporter.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         WORKFLOW META-PROMPTS PLAYBOOK
+         =================================================================== -->
+    <section class="editorial-sheet" id="playbook">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow">Structured Workflows &nbsp;/&nbsp; Zero-Fluff Audit Templates</p>
+          <h2 class="section-title">Financial Workflow Playbook</h2>
+        </div>
+        <span id="playbook-tool-label" class="sync-badge">Synced to Plain English / AI Prompt</span>
+      </div>
+      <p class="section-intro">
+        Copy-paste analytical templates for personal cash-flow audits, debt payoff plans, fee drag reviews, small-business cash runway checks, 10-K skeptic breakdowns, and spreadsheet model audits—automatically synced to your active tool on the bottom bar.
+      </p>
+      <div class="vibe-grid" id="playbook-root"></div>
+    </section>
+
+    <!-- ===================================================================
+         DIAGNOSE MY NUMBERS (TROUBLESHOOTING MATRIX)
+         =================================================================== -->
+    <section class="editorial-sheet" id="diagnose">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow">Diagnostic Cheat Sheet &nbsp;/&nbsp; Symptom &rarr; Exact Math Fix</p>
+          <h2 class="section-title">Diagnose My Numbers</h2>
+        </div>
+        <span class="header-hint">16 common personal, investing, trading &amp; business traps</span>
+      </div>
+      <p class="section-intro">
+        Not sure which concept explains what you're seeing? Pick your tool below (or from the bottom bar) to jump straight from a real-world symptom to the underlying math and exact copy-paste formula or prompt.
+      </p>
+      <div class="engine-bar" id="global-tool-bar" style="margin-bottom:16px;"></div>
+      <div class="trouble-grid" id="diagnose-root"></div>
+    </section>
+
+    <!-- ===================================================================
+         LIVE FINANCIAL SANDBOX (INTERACTIVE SLIDERS -> CHART + LIVE PROMPT)
+         =================================================================== -->
+    <section class="editorial-sheet" id="sandbox">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow">Interactive Math Studio &nbsp;/&nbsp; Sliders &rarr; Live Chart &amp; Formula</p>
+          <h2 class="section-title">Live Financial Sandbox</h2>
+        </div>
+        <button type="button" class="btn-copy" id="sandbox-reset-btn">Reset Sandbox</button>
+      </div>
+      <p class="section-intro">
+        Build intuitive feel for compounding, inflation, and percentage fee drag. Drag any slider below to watch the live chart, exact terminal dollar breakdown, and copy-paste formula/prompt rewrite in real time. <em>100% local in your browser—nothing is sent anywhere. Educational illustration only, not a guarantee of future returns.</em>
+      </p>
+
+      <div class="sandbox-grid">
+        <div class="sandbox-stage-col">
+          <div class="sandbox-kpis" id="sandbox-kpis">
+            <div class="kpi-tile">
+              <span class="kpi-label">Total Contributed</span>
+              <strong class="kpi-value" id="kpi-contributed">$185,000</strong>
+            </div>
+            <div class="kpi-tile kpi-highlight">
+              <span class="kpi-label">Net Ending Balance</span>
+              <strong class="kpi-value" id="kpi-ending">$373,530</strong>
+            </div>
+            <div class="kpi-tile kpi-warn">
+              <span class="kpi-label">Lost to Fee Drag</span>
+              <strong class="kpi-value" id="kpi-fees">$54,880</strong>
+            </div>
+          </div>
+
+          <div class="sandbox-canvas-wrap">
+            <canvas id="sandbox-canvas" width="840" height="480" aria-label="Interactive compounding, inflation, and fee drag chart"></canvas>
+            <span class="sandbox-badge">100% LOCAL MATH · ILLUSTRATIVE</span>
+          </div>
+
+          <div class="sandbox-live-prompt-box">
+            <div class="sandbox-prompt-head">
+              <div class="prompt-tab-group" id="sandbox-mode-tabs">
+                <button type="button" class="prompt-tab active" data-sandbox-tab="tool" id="sandbox-tool-tab">Active Tool Output</button>
+                <button type="button" class="prompt-tab" data-sandbox-tab="formula">Exact Math Formula</button>
+              </div>
+              <div style="display:flex;gap:6px;flex-wrap:wrap;">
+                <button type="button" class="btn-copy btn-copy-primary" id="sandbox-copy-btn">Copy Output</button>
+                <button type="button" class="btn-copy btn-copy-gold" id="sandbox-send-builder">+ Send to Builder</button>
+              </div>
+            </div>
+            <p class="prompt-code" id="sandbox-prompt-text"></p>
+          </div>
+        </div>
+
+        <div class="sandbox-controls">
+          <div class="slider-row">
+            <div class="slider-label">
+              <span>Starting Balance</span>
+              <strong id="val-principal">$5,000</strong>
+            </div>
+            <input type="range" id="sl-principal" min="0" max="100000" step="1000" value="5000" />
+            <div class="slider-ends"><span>$0</span><span>$100,000</span></div>
+          </div>
+
+          <div class="slider-row">
+            <div class="slider-label">
+              <span>Monthly Contribution</span>
+              <strong id="val-monthly">$500 / mo</strong>
+            </div>
+            <input type="range" id="sl-monthly" min="50" max="5000" step="50" value="500" />
+            <div class="slider-ends"><span>$50/mo</span><span>$5,000/mo</span></div>
+          </div>
+
+          <div class="slider-row">
+            <div class="slider-label">
+              <span>Nominal Annual Return</span>
+              <strong id="val-return">7.50%</strong>
+            </div>
+            <input type="range" id="sl-return" min="1" max="12" step="0.25" value="7.5" />
+            <div class="slider-ends"><span>1.0% Cash</span><span>12.0% Aggressive</span></div>
+          </div>
+
+          <div class="slider-row">
+            <div class="slider-label">
+              <span>Annual Inflation Rate</span>
+              <strong id="val-inflation">2.50%</strong>
+            </div>
+            <input type="range" id="sl-inflation" min="0" max="6" step="0.25" value="2.5" />
+            <div class="slider-ends"><span>0.0%</span><span>6.0% High</span></div>
+          </div>
+
+          <div class="slider-row">
+            <div class="slider-label">
+              <span>Annual Fee / Expense Ratio</span>
+              <strong id="val-fee">0.75%</strong>
+            </div>
+            <input type="range" id="sl-fee" min="0" max="2" step="0.05" value="0.75" />
+            <div class="slider-ends"><span>0.00% Zero Fee</span><span>2.00% Heavy Fee</span></div>
+          </div>
+
+          <div class="slider-row">
+            <div class="slider-label">
+              <span>Time Horizon</span>
+              <strong id="val-years">30 years</strong>
+            </div>
+            <input type="range" id="sl-years" min="5" max="45" step="1" value="30" />
+            <div class="slider-ends"><span>5 yrs</span><span>45 yrs</span></div>
+          </div>
+
+          <label class="lookdev-toggle-card">
+            <input type="checkbox" id="sl-real" checked />
+            <div>
+              <strong>Show Inflation-Adjusted (Real Today's Dollars)</strong>
+              <small>Uses exact Fisher real return assuming monthly savings keep pace with inflation; uncheck for nominal future dollars</small>
+            </div>
+          </label>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         5-TOOL FINANCIAL ROSETTA STONE
+         =================================================================== -->
+    <section class="editorial-sheet" id="rosetta">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow">Cross-Tool Reference &nbsp;/&nbsp; Formula Translator</p>
+          <h2 class="section-title">5-Tool Financial Rosetta Stone</h2>
+        </div>
+        <span class="header-hint">Click any concept to jump to its full chapter spread</span>
+      </div>
+      <p class="section-intro">
+        Financial concepts stay identical whether you write them on a napkin, in Google Sheets, in Python, or in a SQL warehouse—only the syntax changes. Use this lookup table to translate 16 foundational metrics instantly.
+      </p>
+      <div class="rosetta-table-wrap">
+        <table class="rosetta-table" id="rosetta-table"></table>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         CONTROLLED SIDE-BY-SIDE COMPARISONS (01–03)
+         =================================================================== -->
+    <div id="comparisons-root"></div>
+
+    <!-- ===================================================================
+         INTERACTIVE GLOSSARY (COMPACT HEADER + ON-DEMAND FILTERS POPOVER)
+         =================================================================== -->
+    <section id="glossary">
+      <div class="glossary-compact-bar">
+        <div class="glossary-compact-left">
+          <span class="glossary-compact-title">Illustrated Glossary</span>
+          <span class="glossary-status-label" id="results-count">Showing 76 of 76 terms</span>
+        </div>
+        <div class="glossary-compact-actions">
+          <button type="button" class="btn-copy" id="glossary-open-filters-btn" data-toggle-filters>Search &amp; Filters</button>
+          <button type="button" class="btn-copy" id="glossary-clear-filters-btn" style="display:none;">Reset Filters</button>
+        </div>
+      </div>
+
+      <div id="chapters-root"></div>
+    </section>
+
+    <footer class="editorial-sheet" id="colophon" style="padding:18px 26px;font-size:0.82rem;color:var(--ink-muted);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;">
+      <span><strong>The Prompt Guide: Finance</strong> &middot; &copy; 2026 Superior Brass &middot; v1.1 &middot; Last checked: Dec 24, 2026</span>
+      <span>Educational reference only &mdash; not financial, tax, or legal advice &middot; <a href="#changelog" style="color:var(--navy);font-weight:600;">Changelog</a></span>
+    </footer>
+  </main>
+
+  <!-- On-Demand Glossary Filters Popover Sheet -->
+  <div class="filters-backdrop" id="filters-backdrop"></div>
+  <div class="filters-sheet" id="filters-sheet" role="dialog" aria-modal="false" aria-label="Glossary search and filters">
+    <div class="filters-sheet-head">
+      <strong style="font-family:var(--font-serif);">Search &amp; Filter Glossary</strong>
+      <button type="button" class="filters-close-btn" data-close-filters aria-label="Close filters">&times;</button>
+    </div>
+    <div class="glossary-toolbar" role="region" aria-label="Filter glossary">
+      <div class="toolbar-top">
+        <div class="search-wrap">
+          <span class="search-icon" aria-hidden="true">&#8981;</span>
+          <input id="search-input" class="search-input" type="search" placeholder="Search 76 terms (e.g. mortgage, tax forms, W-4, credit card, 401k, Roth IRA, options, crypto, DCF)..." autocomplete="off" />
+        </div>
+        <div class="mode-switch" role="group" aria-label="Default prompt tab">
+          <button type="button" class="mode-btn active" data-global-mode="tool">Tool Formula / Prompt</button>
+          <button type="button" class="mode-btn" data-global-mode="math">Core Math</button>
+          <button type="button" class="mode-btn" data-global-mode="pitfall">Watch-Out</button>
+        </div>
+        <button type="button" class="btn-copy" id="starred-filter-btn" title="Show only your starred favorite terms">&#9733; Starred (<span id="starred-count">0</span>)</button>
+        <button type="button" class="btn-copy btn-copy-gold" id="open-fs-compare-btn" title="Compare any two charts side by side">Compare Any 2</button>
+        <span class="results-count" id="filters-sheet-count">Showing 76 of 76 terms</span>
+      </div>
+      <div class="chapter-pills" id="chapter-pills" role="tablist" aria-label="Filter by chapter"></div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       PERSISTENT SINGLE-ROW FOOTER NAV BAR
+       ===================================================================== -->
+  <nav class="sticky-footer-nav" aria-label="Book navigation">
+    <div class="footer-left-group">
+      <span class="footer-book-label" title="v1.1 · Last checked: Dec 24, 2026">The Prompt Guide: Finance &middot; v1.1</span>
+      <button type="button" class="footer-link footer-link-pdf" data-print-pdf title="Export offline PDF for the active tool">PDF</button>
+    </div>
+    <div class="footer-nav-links">
+      <a href="#contents" class="footer-link">Contents</a>
+      <a href="#playbook" class="footer-link">Playbook</a>
+      <a href="#diagnose" class="footer-link">Diagnose</a>
+      <a href="#sandbox" class="footer-link">Sandbox</a>
+      <a href="#rosetta" class="footer-link">Rosetta</a>
+      <a href="#glossary" class="footer-link">Glossary</a>
+      <button type="button" class="footer-link footer-link-filters" data-toggle-filters aria-expanded="false" id="footer-filters-btn" title="Open glossary search &amp; chapter filters">
+        Filters <span class="filter-active-badge" id="footer-filter-badge" style="display:none;"></span>
+      </button>
+      <button type="button" class="footer-link" data-open-palette title="Quick Search (Ctrl+K)">Search <kbd class="kbd-mini">Ctrl+K</kbd></button>
+      <label class="footer-engine-wrap" title="Switch active tool across the entire book">
+        <span class="footer-engine-tag">Tool</span>
+        <select id="footer-tool-select" class="footer-engine-select" aria-label="Active Financial Tool">
+          <option value="plain">Plain English / AI</option>
+          <option value="sheets">Excel / Sheets</option>
+          <option value="python">Python (pandas)</option>
+          <option value="sql">SQL (Ledger)</option>
+          <option value="audit">AI Stress-Test</option>
+        </select>
+      </label>
+      <button type="button" class="footer-link footer-link-accent" data-open-builder>
+        Builder <span class="builder-count-pill" id="builder-count">4</span>
+      </button>
+      <button type="button" class="footer-link footer-link-theme" id="theme-toggle-btn" data-toggle-theme aria-pressed="false" aria-label="Switch to Dark mode" title="Switch to Dark mode">&#9790;</button>
+      <button type="button" class="footer-link footer-link-safe" data-open-security title="Not Financial Advice disclaimer, offline privacy &amp; license">Not Advice / Notes</button>
+    </div>
+  </nav>
+
+  <!-- =====================================================================
+       INTERACTIVE PLAN & PROMPT BUILDER SLIDE-OVER DRAWER
+       ===================================================================== -->
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+  <aside class="builder-drawer" id="builder-drawer" aria-label="Live Plan and Prompt Builder">
+    <div class="drawer-head">
+      <h2>Plan &amp; Prompt Builder</h2>
+      <button type="button" class="drawer-close" data-close-builder aria-label="Close">&times;</button>
+    </div>
+    <div class="drawer-body">
+      <div class="saved-guides-panel" id="saved-guides-panel">
+        <div class="saved-guides-head">
+          <span class="field-label" style="margin:0;">Saved Local Checklists <span id="saved-guides-count" style="color:var(--navy);">(0)</span></span>
+          <button type="button" id="guide-new-btn" class="saved-guide-btn" title="Start a fresh unsaved draft">+ New Draft</button>
+        </div>
+        <div class="saved-guides-save-row">
+          <input id="builder-guide-name" class="drawer-input" type="text" placeholder="Plan name (e.g. 2026 Debt &amp; Index Audit)..." maxlength="80" />
+          <button type="button" id="guide-save-btn" class="btn-copy btn-copy-primary">Save Locally</button>
+        </div>
+        <div class="saved-guides-list" id="saved-guides-list"></div>
+      </div>
+
+      <div>
+        <span class="field-label">1. Output Format</span>
+        <div class="mode-switch" style="width:100%;">
+          <button type="button" class="mode-btn active" data-builder-mode="tool" style="flex:1;">Tool Formula / Prompt</button>
+          <button type="button" class="mode-btn" data-builder-mode="checklist" style="flex:1;">Action Checklist</button>
+          <button type="button" class="mode-btn" data-builder-mode="audit" style="flex:1;">AI Red-Flag Audit</button>
+        </div>
+      </div>
+
+      <div id="builder-tool-row">
+        <label class="field-label" for="builder-tool">Target Tool / Format</label>
+        <select id="builder-tool" class="drawer-select">
+          <option value="plain">Plain English / AI Prompt</option>
+          <option value="sheets">Excel / Google Sheets Formulas</option>
+          <option value="python">Python (pandas / numpy)</option>
+          <option value="sql">SQL (Ledger &amp; Analytics)</option>
+          <option value="audit">AI Stress-Test / Red-Flag Review</option>
+        </select>
+      </div>
+
+      <div>
+        <label class="field-label" for="builder-subject">2. Your Scenario or Goal (stays local on your PC)</label>
+        <input id="builder-subject" class="drawer-input" type="text" placeholder="e.g. Evaluating a $65k salary budget, paying off 22% APR cards, or auditing an indie SaaS..." />
+        <div class="preset-chips" id="builder-presets"></div>
+        <span class="field-label" style="margin-top:10px;">One-Click Starter Playbooks</span>
+        <div class="preset-chips" id="builder-starter-kits"></div>
+      </div>
+
+      <div>
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+          <span class="field-label" style="margin:0;">3. Stacked Financial Concepts</span>
+          <button type="button" id="builder-clear-btn" class="clear-link-btn">Clear All</button>
+        </div>
+        <div class="selected-terms-box" id="builder-selected-chips"></div>
+        <div class="advisor-stack" id="builder-advisor"></div>
+      </div>
+
+      <div>
+        <label class="field-label" for="builder-notes">Assumptions &amp; Constraints (optional — included in Markdown export)</label>
+        <textarea id="builder-notes" class="drawer-textarea" placeholder="Time horizon, currency, tax jurisdiction, target emergency runway, risk limits, or fee thresholds..."></textarea>
+      </div>
+
+      <label class="checkbox-row">
+        <input id="builder-guardrails" type="checkbox" checked />
+        Include verification guardrails &amp; "Not Financial Advice" reminder
+      </label>
+
+      <div>
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px;margin-bottom:8px;">
+          <span class="field-label" style="margin:0;">4. Ready-to-Paste Master Output</span>
+          <div class="builder-action-row">
+            <button type="button" class="btn-copy btn-copy-primary" id="builder-copy-btn">Copy Output</button>
+            <button type="button" class="btn-copy" id="builder-copy-md-btn">Copy .md</button>
+            <button type="button" class="btn-copy btn-copy-gold" id="builder-export-md-btn">Download .md</button>
+          </div>
+        </div>
+        <div class="master-output" id="master-prompt-output"></div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Full-Screen Split Compare Modal -->
+  <div class="fs-modal" id="fullscreen-split-modal" role="dialog" aria-modal="true" aria-label="Full-Screen Split Compare">
+    <div class="fs-modal-card">
+      <div class="fs-modal-head">
+        <div>
+          <span class="split-compare-pill">Full-Screen Lab</span>
+          <strong style="margin-left:8px;font-family:var(--font-serif);font-size:1.2rem;">Side-by-Side Chart Inspector</strong>
+        </div>
+        <div class="split-selectors">
+          <label class="split-select-group" style="color:#d4e2f0;">
+            <span>Left:</span>
+            <select id="fs-select-left" class="split-select"></select>
+          </label>
+          <label class="split-select-group" style="color:#d4e2f0;">
+            <span>Right:</span>
+            <select id="fs-select-right" class="split-select"></select>
+          </label>
+          <button type="button" class="drawer-close" data-close-fs-compare aria-label="Close">&times;</button>
+        </div>
+      </div>
+      <div class="split-stage fs-split-stage" id="fs-split-stage" data-split-stage="fullscreen" style="--split:50%;" tabindex="0" role="slider" aria-label="Full-screen split comparison slider" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+        <div class="split-layer split-layer-after" id="fs-layer-after"></div>
+        <div class="split-layer split-layer-before" id="fs-layer-before"></div>
+        <div class="split-divider"><div class="split-handle">&harr;</div></div>
+        <span class="split-tag split-tag-left" id="fs-tag-left">Left</span>
+        <span class="split-tag split-tag-right" id="fs-tag-right">Right</span>
+      </div>
+      <div class="fs-modal-foot">
+        <span id="fs-caption">Drag the divider or use &larr; / &rarr; arrow keys to inspect both charts cleanly.</span>
+        <span>Press Esc to close</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Quick Command Palette (Ctrl+K / /) -->
+  <div class="palette-backdrop" id="cmd-palette" role="dialog" aria-modal="true" aria-label="Quick Command Palette">
+    <div class="palette-card">
+      <div class="palette-input-row">
+        <span class="palette-icon">&#8981;</span>
+        <input id="palette-input" class="palette-input" type="search" placeholder="Jump to any of 76 terms, 16 diagnostics, 16 chapters, Playbook, or Saved Plans..." autocomplete="off" />
+        <button type="button" class="saved-guide-btn" data-close-palette>ESC</button>
+      </div>
+      <div class="palette-results" id="palette-results"></div>
+      <div class="palette-foot">
+        <span>&uarr;&darr; Navigate &middot; Enter Open &middot; Esc Close</span>
+        <span>Shortcut: Ctrl+K or /</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Not Financial Advice, Privacy & License Notes Modal -->
+  <div class="palette-backdrop" id="security-modal" role="dialog" aria-modal="true" aria-label="Disclaimer, Privacy and License Notes">
+    <div class="security-card">
+      <div class="drawer-head">
+        <h2>Disclaimer, Privacy &amp; License Notes</h2>
+        <button type="button" class="drawer-close" data-close-security aria-label="Close">&times;</button>
+      </div>
+      <div class="security-body">
+        <div class="modal-legal-banner">
+          <strong>NOT FINANCIAL, INVESTMENT, TAX, OR LEGAL ADVICE:</strong> This guide is strictly an educational reference, formula handbook, and prompt-engineering toolkit. Nothing here recommends any security, asset allocation, tax strategy, or legal structure. Always verify calculations independently and consult a qualified fiduciary advisor, CPA, or licensed attorney before making financial decisions.
+        </div>
+        <ul class="security-list">
+          <li><strong>Version &amp; Last Checked:</strong> Edition <strong>v1.1</strong> &middot; Last checked: <strong>Dec 24, 2026</strong> (see the <a href="#changelog" data-close-security style="color:var(--navy);font-weight:600;">Changelog</a> in Contents).</li>
+          <li><strong>100% Offline &amp; Zero Outbound Requests:</strong> No analytics, no trackers, no remote CDNs, and no remote web fonts (Inter, Newsreader, and JetBrains Mono are bundled locally inside <code>fonts/</code> under SIL OFL 1.1). Every slider number, scenario note, and saved checklist stays strictly inside your browser's <code>localStorage</code> and never leaves your computer.</li>
+          <li><strong>Static Vanilla JS &amp; Strict CSP:</strong> Zero npm runtime dependencies, zero <code>eval()</code>, and a Content-Security-Policy locking <code>default-src 'self'</code>, <code>script-src 'self'</code>, <code>font-src 'self'</code>, and <code>connect-src 'self'</code> (with <code>style-src 'self' 'unsafe-inline'</code> for layout styles only).</li>
+          <li><strong>Illustrative Charts &amp; Tax Scope:</strong> All 76 term illustrations and comparison charts are mathematically computed client-side diagrams (zero external images). Tax-account examples marked <em>(US Example)</em> explain structural mechanics without hardcoding annual statutory limits that change every tax year.</li>
+          <li><strong>Local Preview Server Safeguards:</strong> <code>serve.ps1</code> binds only to <code>127.0.0.1</code> / <code>localhost</code>, sends <code>X-Frame-Options: DENY</code> and <code>X-Content-Type-Options: nosniff</code>, serves only allowlisted static asset types (blocking dotfiles, scripts, and Windows NTFS streams), validates <code>%PDF-</code> headers and filenames, and enforces same-origin headers (<code>Origin</code>, <code>Sec-Fetch-Site: same-origin</code>, and <code>X-FPG-Local: 1</code>) on <code>POST /save-pdf</code>.</li>
+          <li><strong>Checksums &amp; License:</strong> <code>SHA256SUMS.txt</code> verifies file integrity when compared against a hash published independently (such as a release page). Guide content, editorial compilation, and charts are licensed under <strong>CC BY-NC-ND 4.0</strong> (free to read &amp; share; commercial rights reserved by Superior Brass); static viewer scripts are licensed under the <strong>MIT License</strong> (see <code>LICENSE</code>).</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lightbox & Toast -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
+    <div class="lightbox-card">
+      <div id="lightbox-stage"></div>
+      <div class="lightbox-caption" id="lightbox-caption"></div>
+    </div>
+  </div>
+  <div class="pdf-ready-banner" id="pdf-ready-banner" role="status">
+    <span id="pdf-ready-text">PDF exported!</span>
+    <a id="pdf-ready-link" href="#" target="_blank" rel="noopener">Open PDF</a>
+    <button type="button" class="pdf-ready-close" id="pdf-ready-close" aria-label="Dismiss">&times;</button>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data-acts123.js"></script>
+  <script src="data-acts45.js"></script>
+  <script src="charts.js"></script>
+  <script src="sandbox.js"></script>
+  <script src="pdf-export.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
